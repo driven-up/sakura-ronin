@@ -2,6 +2,8 @@
 
 A 3D samurai duel that runs in your browser, built with Claude and simple prompts. No coding and no 3D experience needed.
 
+![The finished game](images/samurai-final-fight.webp)
+
 **[Play the game free](https://drivenup.itch.io/sakura-ronin)**
 
 This page has the prompts I used, step by step. Copy them, change them, and build your own game.
@@ -34,6 +36,8 @@ Make one folder for the project, with a folder called `samurai-game` inside it. 
 ## Step 1: The grey sword fight
 
 Start with grey shapes only. First make the fight feel good, then make it look good.
+
+![The grey sword fight](images/samurai-grey-fight.webp)
 
 **Game chat:**
 
@@ -88,6 +92,8 @@ Then save three files in my samurai game folder: cherry_tree.glb and temple.glb,
 
 My first result looked like a toy. The fix was to give Claude a picture with the mood I wanted, and to say exactly what to change. **Attach your own reference picture** with this one:
 
+![My first result looked like a toy](images/samurai-first-world-toy.webp)
+
 ```text
 This looks like a toy, and I want it to look real. Use this picture as the reference for the mood, the light, the camera and the amount of detail, but keep it our own place, with pink cherry blossom instead of the red leaves. Change these things:
 
@@ -105,6 +111,8 @@ Don't export anything until I say OK. After that, save everything in my samurai-
 ```
 
 When you like it, tell Claude to export everything, the ground too. You should have `cherry_tree.glb`, `temple.glb`, `ground.glb` and `background.jpg` in your `samurai-game` folder. Also ask for the exact direction of the sun, because you need it in step 4.
+
+![The final world in Blender](images/samurai-blender-world.webp)
 
 **Tip:** give Claude a reference picture from the very first prompt. It saves a lot of time.
 
@@ -158,6 +166,8 @@ Make him bigger first: without the horns, the top of his helmet should be about 
 
 Mixamo has several moves with the same name, so your file names can be different. Check what each file does, and change the names in the next prompt if you need to.
 
+![Great sword moves in Mixamo](images/samurai-mixamo-sword-moves.webp)
+
 ---
 
 ## Step 4: Put it all together
@@ -192,6 +202,8 @@ I attached a picture of this same scene from Blender. Use it as the guide for th
 ```
 
 If a sword or a foot looks wrong, send Claude a screenshot and say what is wrong in one sentence.
+
+![Real samurai in the real world](images/samurai-real-models.webp)
 
 ---
 
@@ -275,6 +287,8 @@ Keep it at 30 frames per second on this Mac, and lower hidden things first. Work
 ```
 
 I loved the new details, but not the golden light. I attached a screenshot from before and one from after, and asked Claude to change only the light:
+
+![The golden light I did not like](images/samurai-golden-light.webp)
 
 ```text
 The first screenshot is the older version, the second is the game now. I love the new petals, grass, banners, lanterns, mist and sun rays, so keep all of them. But I don't like the golden glow. Bring back the light and colours of the first screenshot: a fresh, bright, early morning.
@@ -376,6 +390,8 @@ Every Japanese letter must show correctly in the brush font. Text must be sharp 
 - **Save a copy of the game folder** before every big prompt.
 
 Your result will not look exactly like mine, because Claude builds it new every time.
+
+![The final morning light](images/samurai-morning-light.webp)
 
 ## Controls
 
