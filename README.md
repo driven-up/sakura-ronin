@@ -4,7 +4,7 @@ A 3D samurai duel that runs in your browser, built with Claude and simple prompt
 
 ![The finished game](images/samurai-final-fight.webp)
 
-**[Play the game free](https://drivenup.itch.io/sakura-ronin)**
+**[Play the game free](https://drivenup.itch.io/sakura-ronin)** · **[Watch the video](https://www.youtube.com/watch?v=Goal12Ouh8k)**
 
 This page has the prompts I used, step by step. Copy them, change them, and build your own game.
 
